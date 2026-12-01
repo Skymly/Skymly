@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="52" viewBox="0 0 880 52" role="img" aria-label="Skymly · 落笔wys · Ink in. APIs out.">
+  <style>
+    .fg { fill: #f0f6fc; }
+    .secondary { fill: #94a3b8; }
+    .muted { fill: #64748b; }
+    .faint { fill: #475569; }
+    .accent { fill: #a78bfa; }
+    .accent2 { fill: #818cf8; }
+    .emerald { fill: #34d399; }
+    .hairline { stroke: #1e2636; fill: none; }
+    .inset-box { fill: #0b0f17; stroke: #1e2636; stroke-width: 1; }
+    .accent-box { fill: #0b0f17; stroke: #a78bfa; stroke-opacity: 0.32; stroke-width: 1; }
+    .accent-pill { fill: #8b5cf6; fill-opacity: 0.13; stroke: #a78bfa; stroke-opacity: 0.32; stroke-width: 1; }
+    .chip-box { fill: #0b0f17; stroke: #1e2636; stroke-width: 1; }
+    .cross { stroke: #818cf8; stroke-opacity: 0.22; stroke-width: 1; fill: none; }
+    .rail { stroke: #252d3d; stroke-width: 1.25; fill: none; }
+    .rail-accent { stroke: #a78bfa; stroke-opacity: 0.45; stroke-width: 1.25; fill: none; }
+    .arrow { stroke: #a78bfa; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .icon-stroke { stroke: #a78bfa; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-stroke-2 { stroke: #818cf8; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-fill { fill: #a78bfa; }
+    .syn-attr { fill: #c4b5fd; }
+    .syn-kw { fill: #818cf8; }
+    .syn-type { fill: #7dd3fc; }
+    .syn-id { fill: #e2e8f0; }
+    .syn-comment { fill: #64748b; }
+    .syn-punct { fill: #475569; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim { display: none; }
+    }
+  </style>
+  <line class="hairline" x1="16" y1="26" x2="262" y2="26"/>
+  <circle cx="16" cy="26" r="2" fill="#252d3d"/>
+
+  <rect class="chip-box" x="274" y="12" width="332" height="28" rx="14"/>
+  <path d="M294 21.5 L298.5 26 L294 30.5 L289.5 26 Z" fill="#a78bfa"/>
+  <text class="mono muted" x="448" y="29.5" font-size="10" font-weight="600" letter-spacing="1.4" text-anchor="middle">SKYMLY  ·  落笔WYS  ·  INK IN. APIS OUT.</text>
+  <path d="M586 21.5 L590.5 26 L586 30.5 L581.5 26 Z" fill="#818cf8" opacity="0.65"/>
+
+  <line class="hairline" x1="618" y1="26" x2="864" y2="26"/>
+  <circle cx="864" cy="26" r="2" fill="#252d3d"/>
+</svg>

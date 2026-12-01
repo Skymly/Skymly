@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="166" viewBox="0 0 440 166" role="img" aria-label="AssemblyMeta — emit MSBuild, Git and assembly metadata constants">
+  <title>AssemblyMeta — Emit MSBuild, Git &amp; assembly metadata constants</title>
+  <defs>
+    <linearGradient id="c-assemblymeta-dark-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11161f"/>
+      <stop offset="100%" stop-color="#151b27"/>
+    </linearGradient>
+    <linearGradient id="c-assemblymeta-dark-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="c-assemblymeta-dark-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#818cf8" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="c-assemblymeta-dark-clip">
+      <rect x="0.5" y="0.5" width="431" height="163" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .fg { fill: #f0f6fc; }
+    .secondary { fill: #94a3b8; }
+    .muted { fill: #64748b; }
+    .faint { fill: #475569; }
+    .accent { fill: #a78bfa; }
+    .accent2 { fill: #818cf8; }
+    .emerald { fill: #34d399; }
+    .hairline { stroke: #1e2636; fill: none; }
+    .inset-box { fill: #0b0f17; stroke: #1e2636; stroke-width: 1; }
+    .accent-box { fill: #0b0f17; stroke: #a78bfa; stroke-opacity: 0.32; stroke-width: 1; }
+    .accent-pill { fill: #8b5cf6; fill-opacity: 0.13; stroke: #a78bfa; stroke-opacity: 0.32; stroke-width: 1; }
+    .chip-box { fill: #0b0f17; stroke: #1e2636; stroke-width: 1; }
+    .cross { stroke: #818cf8; stroke-opacity: 0.22; stroke-width: 1; fill: none; }
+    .rail { stroke: #252d3d; stroke-width: 1.25; fill: none; }
+    .rail-accent { stroke: #a78bfa; stroke-opacity: 0.45; stroke-width: 1.25; fill: none; }
+    .arrow { stroke: #a78bfa; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .icon-stroke { stroke: #a78bfa; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-stroke-2 { stroke: #818cf8; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-fill { fill: #a78bfa; }
+    .syn-attr { fill: #c4b5fd; }
+    .syn-kw { fill: #818cf8; }
+    .syn-type { fill: #7dd3fc; }
+    .syn-id { fill: #e2e8f0; }
+    .syn-comment { fill: #64748b; }
+    .syn-punct { fill: #475569; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim { display: none; }
+    }
+  </style>
+
+  <g transform="translate(4 1)">
+    <g clip-path="url(#c-assemblymeta-dark-clip)">
+      <rect x="0" y="0" width="432" height="164" fill="url(#c-assemblymeta-dark-bg)"/>
+      <rect x="248" y="0" width="184" height="84" fill="url(#c-assemblymeta-dark-dots)"/>
+      <rect x="0" y="0" width="220" height="2" fill="url(#c-assemblymeta-dark-bar)"/>
+    </g>
+    <rect x="0.5" y="0.5" width="431" height="163" rx="14" fill="none" stroke="#252d3d"/>
+
+    <!-- Header row -->
+    <rect class="accent-pill" x="22" y="20" width="28" height="20" rx="5.5"/>
+    <text class="mono accent" x="36" y="33.5" font-size="10" font-weight="700" text-anchor="middle">05</text>
+    <text class="mono muted" x="60" y="33.5" font-size="10" font-weight="600" letter-spacing="1.1">SOURCE GENERATOR</text>
+
+    <rect class="inset-box" x="372" y="18" width="38" height="38" rx="10"/>
+    <g transform="translate(379 25)">
+    <path class="icon-stroke" d="M6 2.5 h8 l4.5 4.5 v14.5 H6 Z M14 2.5 v4.5 h4.5"/>
+    <path class="icon-stroke" d="M10.5 11.5 l-2.2 2.5 2.2 2.5 M14 11.5 l2.2 2.5 -2.2 2.5"/>
+    </g>
+
+    <!-- Title and description -->
+    <text class="sans fg" x="22" y="77" font-size="19.5" font-weight="700" letter-spacing="-0.2">AssemblyMeta</text>
+    <text class="sans secondary" x="22" y="100" font-size="12.5" font-weight="400">Emit MSBuild, Git &amp; assembly metadata constants</text>
+
+    <!-- Footer separator -->
+    <line class="hairline" x1="22" y1="121" x2="410" y2="121"/>
+
+    <!-- Tech pills and repo link cue -->
+    <rect class="chip-box" x="22" y="133" width="48" height="20" rx="5.5"/>
+    <text class="mono secondary" x="46" y="146.5" font-size="10" font-weight="500" text-anchor="middle">NuGet</text>
+    <rect class="chip-box" x="76" y="133" width="61" height="20" rx="5.5"/>
+    <text class="mono secondary" x="106.5" y="146.5" font-size="10" font-weight="500" text-anchor="middle">MSBuild</text>
+    <rect class="chip-box" x="143" y="133" width="54" height="20" rx="5.5"/>
+    <text class="mono secondary" x="170" y="146.5" font-size="10" font-weight="500" text-anchor="middle">Roslyn</text>
+    <text class="mono accent" x="410" y="146.5" font-size="10.5" font-weight="500" text-anchor="end">Skymly/AssemblyMeta ↗</text>
+  </g>
+</svg>

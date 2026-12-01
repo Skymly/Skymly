@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="18" viewBox="0 0 880 18" role="img" aria-hidden="true">
+  <style>
+    .fg { fill: #f0f6fc; }
+    .secondary { fill: #94a3b8; }
+    .muted { fill: #64748b; }
+    .faint { fill: #475569; }
+    .accent { fill: #a78bfa; }
+    .accent2 { fill: #818cf8; }
+    .emerald { fill: #34d399; }
+    .hairline { stroke: #1e2636; fill: none; }
+    .inset-box { fill: #0b0f17; stroke: #1e2636; stroke-width: 1; }
+    .accent-box { fill: #0b0f17; stroke: #a78bfa; stroke-opacity: 0.32; stroke-width: 1; }
+    .accent-pill { fill: #8b5cf6; fill-opacity: 0.13; stroke: #a78bfa; stroke-opacity: 0.32; stroke-width: 1; }
+    .chip-box { fill: #0b0f17; stroke: #1e2636; stroke-width: 1; }
+    .cross { stroke: #818cf8; stroke-opacity: 0.22; stroke-width: 1; fill: none; }
+    .rail { stroke: #252d3d; stroke-width: 1.25; fill: none; }
+    .rail-accent { stroke: #a78bfa; stroke-opacity: 0.45; stroke-width: 1.25; fill: none; }
+    .arrow { stroke: #a78bfa; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .icon-stroke { stroke: #a78bfa; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-stroke-2 { stroke: #818cf8; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-fill { fill: #a78bfa; }
+    .syn-attr { fill: #c4b5fd; }
+    .syn-kw { fill: #818cf8; }
+    .syn-type { fill: #7dd3fc; }
+    .syn-id { fill: #e2e8f0; }
+    .syn-comment { fill: #64748b; }
+    .syn-punct { fill: #475569; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim { display: none; }
+    }
+  </style>
+  <line class="hairline" x1="16" y1="9" x2="418" y2="9"/>
+  <rect x="436" y="5" width="8" height="8" rx="1.8" fill="none" stroke="#a78bfa" stroke-width="1.3" transform="rotate(45 440 9)"/>
+  <circle class="accent" cx="440" cy="9" r="1.4"/>
+  <line class="hairline" x1="462" y1="9" x2="864" y2="9"/>
+</svg>

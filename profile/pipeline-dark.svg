@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="126" viewBox="0 0 880 126" role="img" aria-label="Declare attributes, analyze Roslyn symbols, emit generated C# APIs, run on a tiny runtime">
+  <title>Compile-time Roslyn pipeline</title>
+  <defs>
+    <linearGradient id="pipe-dark-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#11161f"/>
+      <stop offset="100%" stop-color="#151b27"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .fg { fill: #f0f6fc; }
+    .secondary { fill: #94a3b8; }
+    .muted { fill: #64748b; }
+    .faint { fill: #475569; }
+    .accent { fill: #a78bfa; }
+    .accent2 { fill: #818cf8; }
+    .emerald { fill: #34d399; }
+    .hairline { stroke: #1e2636; fill: none; }
+    .inset-box { fill: #0b0f17; stroke: #1e2636; stroke-width: 1; }
+    .accent-box { fill: #0b0f17; stroke: #a78bfa; stroke-opacity: 0.32; stroke-width: 1; }
+    .accent-pill { fill: #8b5cf6; fill-opacity: 0.13; stroke: #a78bfa; stroke-opacity: 0.32; stroke-width: 1; }
+    .chip-box { fill: #0b0f17; stroke: #1e2636; stroke-width: 1; }
+    .cross { stroke: #818cf8; stroke-opacity: 0.22; stroke-width: 1; fill: none; }
+    .rail { stroke: #252d3d; stroke-width: 1.25; fill: none; }
+    .rail-accent { stroke: #a78bfa; stroke-opacity: 0.45; stroke-width: 1.25; fill: none; }
+    .arrow { stroke: #a78bfa; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .icon-stroke { stroke: #a78bfa; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-stroke-2 { stroke: #818cf8; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-fill { fill: #a78bfa; }
+    .syn-attr { fill: #c4b5fd; }
+    .syn-kw { fill: #818cf8; }
+    .syn-type { fill: #7dd3fc; }
+    .syn-id { fill: #e2e8f0; }
+    .syn-comment { fill: #64748b; }
+    .syn-punct { fill: #475569; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim { display: none; }
+    }
+  </style>
+
+  <!-- Continuous rail behind stage cards -->
+  <path class="rail" d="M98 45 H782"/>
+  <circle class="accent anim" r="3.2">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M98 45 H782"/>
+  </circle>
+
+  <g transform="translate(2 4)">
+    <rect x="0.5" y="0.5" width="191" height="82" rx="12" fill="url(#pipe-dark-card)" stroke="#252d3d"/>
+    <rect x="16" y="0.5" width="34" height="2" rx="1" fill="#a78bfa" opacity="0.8"/>
+    <text class="mono accent" x="16" y="22" font-size="10" font-weight="700" letter-spacing="1">01</text>
+    <rect class="accent-pill" x="40" y="10" width="42" height="17" rx="4.5"/>
+    <text class="mono accent" x="61" y="21.5" font-size="9.5" font-weight="600" text-anchor="middle">*.cs</text>
+    <g transform="translate(160 11)"><path class="icon-stroke" d="M4 3 h-2.5 v10 h2.5 M12 3 h2.5 v10 h-2.5"/><circle class="icon-fill" cx="8" cy="8" r="1.6"/></g>
+    <text class="sans fg" x="16" y="48" font-size="14.5" font-weight="700">Declare</text>
+    <text class="sans secondary" x="16" y="67" font-size="11">Attributes &amp; intent</text>
+  </g>
+  <g transform="translate(230 4)">
+    <rect x="0.5" y="0.5" width="191" height="82" rx="12" fill="url(#pipe-dark-card)" stroke="#252d3d"/>
+    <rect x="16" y="0.5" width="34" height="2" rx="1" fill="#a78bfa" opacity="0.8"/>
+    <text class="mono accent" x="16" y="22" font-size="10" font-weight="700" letter-spacing="1">02</text>
+    <rect class="accent-pill" x="40" y="10" width="62" height="17" rx="4.5"/>
+    <text class="mono accent" x="71" y="21.5" font-size="9.5" font-weight="600" text-anchor="middle">ISymbol</text>
+    <g transform="translate(160 11)"><circle class="icon-stroke" cx="4" cy="8" r="2"/><circle class="icon-stroke" cx="12" cy="4" r="2"/><circle class="icon-stroke" cx="12" cy="12" r="2"/><path class="icon-stroke" d="M6 7.2 L10 4.8 M6 8.8 L10 11.2"/></g>
+    <text class="sans fg" x="16" y="48" font-size="14.5" font-weight="700">Analyze</text>
+    <text class="sans secondary" x="16" y="67" font-size="11">Roslyn symbol graph</text>
+  </g>
+  <g transform="translate(458 4)">
+    <rect x="0.5" y="0.5" width="191" height="82" rx="12" fill="url(#pipe-dark-card)" stroke="#252d3d"/>
+    <rect x="16" y="0.5" width="34" height="2" rx="1" fill="#a78bfa" opacity="0.8"/>
+    <text class="mono accent" x="16" y="22" font-size="10" font-weight="700" letter-spacing="1">03</text>
+    <rect class="accent-pill" x="40" y="10" width="55" height="17" rx="4.5"/>
+    <text class="mono accent" x="67.5" y="21.5" font-size="9.5" font-weight="600" text-anchor="middle">*.g.cs</text>
+    <g transform="translate(160 11)"><path class="icon-stroke" d="M5 4.5 L2 8 L5 11.5 M11 4.5 L14 8 L11 11.5 M9 3.5 L7 12.5"/></g>
+    <text class="sans fg" x="16" y="48" font-size="14.5" font-weight="700">Emit</text>
+    <text class="sans secondary" x="16" y="67" font-size="11">Generated C# APIs</text>
+  </g>
+  <g transform="translate(686 4)">
+    <rect x="0.5" y="0.5" width="191" height="82" rx="12" fill="url(#pipe-dark-card)" stroke="#252d3d"/>
+    <rect x="16" y="0.5" width="34" height="2" rx="1" fill="#a78bfa" opacity="0.8"/>
+    <text class="mono accent" x="16" y="22" font-size="10" font-weight="700" letter-spacing="1">04</text>
+    <rect class="accent-pill" x="40" y="10" width="68" height="17" rx="4.5"/>
+    <text class="mono accent" x="74" y="21.5" font-size="9.5" font-weight="600" text-anchor="middle">AOT / IL</text>
+    <g transform="translate(160 11)"><path class="icon-stroke" d="M9 1.5 L3.5 9 H8 L7 14.5 L12.5 7 H8 Z"/></g>
+    <text class="sans fg" x="16" y="48" font-size="14.5" font-weight="700">Run</text>
+    <text class="sans secondary" x="16" y="67" font-size="11">Tiny zero-bloat runtime</text>
+  </g>
+  <path class="arrow" d="M200 45 h22 M217 40.5 l5 4.5 -5 4.5"/>
+  <path class="arrow" d="M428 45 h22 M445 40.5 l5 4.5 -5 4.5"/>
+  <path class="arrow" d="M656 45 h22 M673 40.5 l5 4.5 -5 4.5"/>
+
+  <text class="mono muted" x="440" y="114" font-size="10" font-weight="500" letter-spacing="1.4" text-anchor="middle">COMPILE-TIME METAPROGRAMMING  ·  THE COMPILER WRITES THE BORING PARTS</text>
+</svg>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-labelledby="hdr-dark-t hdr-dark-d">
+  <title id="hdr-dark-t">Skymly · 落笔wys</title>
+  <desc id="hdr-dark-d">Ink in. APIs out. Compile-time .NET, AI coding tools, and cross-platform apps.</desc>
+  <defs>
+    <linearGradient id="hdr-dark-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11161f"/>
+      <stop offset="100%" stop-color="#151b27"/>
+    </linearGradient>
+    <linearGradient id="hdr-dark-emblem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="hdr-dark-topglow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#a78bfa" stop-opacity="0.7"/>
+      <stop offset="58%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hdr-dark-rad" cx="76%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hdr-dark-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#818cf8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="hdr-dark-clip">
+      <rect x="0.5" y="0.5" width="879" height="235" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .fg { fill: #f0f6fc; }
+    .secondary { fill: #94a3b8; }
+    .muted { fill: #64748b; }
+    .faint { fill: #475569; }
+    .accent { fill: #a78bfa; }
+    .accent2 { fill: #818cf8; }
+    .emerald { fill: #34d399; }
+    .hairline { stroke: #1e2636; fill: none; }
+    .inset-box { fill: #0b0f17; stroke: #1e2636; stroke-width: 1; }
+    .accent-box { fill: #0b0f17; stroke: #a78bfa; stroke-opacity: 0.32; stroke-width: 1; }
+    .accent-pill { fill: #8b5cf6; fill-opacity: 0.13; stroke: #a78bfa; stroke-opacity: 0.32; stroke-width: 1; }
+    .chip-box { fill: #0b0f17; stroke: #1e2636; stroke-width: 1; }
+    .cross { stroke: #818cf8; stroke-opacity: 0.22; stroke-width: 1; fill: none; }
+    .rail { stroke: #252d3d; stroke-width: 1.25; fill: none; }
+    .rail-accent { stroke: #a78bfa; stroke-opacity: 0.45; stroke-width: 1.25; fill: none; }
+    .arrow { stroke: #a78bfa; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .icon-stroke { stroke: #a78bfa; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-stroke-2 { stroke: #818cf8; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-fill { fill: #a78bfa; }
+    .syn-attr { fill: #c4b5fd; }
+    .syn-kw { fill: #818cf8; }
+    .syn-type { fill: #7dd3fc; }
+    .syn-id { fill: #e2e8f0; }
+    .syn-comment { fill: #64748b; }
+    .syn-punct { fill: #475569; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim { display: none; }
+    }
+  </style>
+
+  <g clip-path="url(#hdr-dark-clip)">
+    <rect x="0" y="0" width="880" height="236" fill="url(#hdr-dark-bg)"/>
+    <rect x="0" y="0" width="880" height="236" fill="url(#hdr-dark-grid)"/>
+    <rect x="0" y="0" width="880" height="236" fill="url(#hdr-dark-rad)"/>
+    <rect x="0" y="0" width="880" height="2" fill="url(#hdr-dark-topglow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="235" rx="16" fill="none" stroke="#252d3d"/>
+
+  <!-- Architectural corner crosshairs -->
+  <path class="cross" d="M16 42 h6 M19 39 v6 M858 42 h6 M861 39 v6 M16 220 h6 M19 217 v6 M858 220 h6 M861 217 v6"/>
+
+  <!-- Top chrome bar -->
+  <line class="hairline" x1="1" y1="34" x2="879" y2="34"/>
+  <rect x="24" y="13" width="8" height="8" rx="2" fill="none" stroke="#a78bfa" stroke-width="1.3"/>
+  <circle cx="28" cy="17" r="1.4" fill="#a78bfa"/>
+  <text class="mono muted" x="39" y="20.5" font-size="10" font-weight="600" letter-spacing="1.2">SKYMLY // PROFILE.CS</text>
+
+  <text class="mono muted" x="838" y="20.5" font-size="10" font-weight="500" letter-spacing="1" text-anchor="end">HONG KONG  ·  C# / .NET  ·  ROSLYN</text>
+  <circle class="emerald" cx="850" cy="17" r="3">
+    <animate class="anim" attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Left column: Emblem, Identity, Motto -->
+  <rect x="32" y="54" width="48" height="48" rx="12" fill="url(#hdr-dark-emblem)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 68 h-4 v20 h4 M68 68 h4 v20 h-4"/>
+    <path d="M56 66 L62.5 79 L56 89 L49.5 79 Z"/>
+    <line x1="56" y1="77" x2="56" y2="88"/>
+  </g>
+  <circle cx="56" cy="76.5" r="1.6" fill="#ffffff"/>
+
+  <text class="sans fg" x="96" y="79" font-size="34" font-weight="700" letter-spacing="-0.6">Skymly</text>
+  <text class="sans secondary" x="97" y="101" font-size="13.5" font-weight="500" letter-spacing="0.4">落笔wys</text>
+
+  <text class="sans fg" x="32" y="138" font-size="16.5" font-weight="600" letter-spacing="0.2">Ink in. APIs out.</text>
+  <text class="sans secondary" x="32" y="161" font-size="12.5" font-weight="400">Compile-time .NET · AI coding tools · cross-platform apps</text>
+
+  <rect class="chip-box" x="32" y="185" width="66" height="24" rx="6"/>
+  <text class="mono secondary" x="65" y="200.5" font-size="10.5" font-weight="500" text-anchor="middle">C# / F#</text>
+  <rect class="chip-box" x="106" y="185" width="79" height="24" rx="6"/>
+  <text class="mono secondary" x="145.5" y="200.5" font-size="10.5" font-weight="500" text-anchor="middle">Roslyn SG</text>
+  <rect class="chip-box" x="193" y="185" width="73" height="24" rx="6"/>
+  <text class="mono secondary" x="229.5" y="200.5" font-size="10.5" font-weight="500" text-anchor="middle">.NET MCP</text>
+  <rect class="chip-box" x="274" y="185" width="73" height="24" rx="6"/>
+  <text class="mono secondary" x="310.5" y="200.5" font-size="10.5" font-weight="500" text-anchor="middle">Avalonia</text>
+
+  <!-- Right column: Miniature Roslyn Codegen Blueprint -->
+  <line class="hairline" x1="472" y1="48" x2="472" y2="220"/>
+
+  <!-- Source card -->
+  <rect class="inset-box" x="492" y="50" width="360" height="58" rx="10"/>
+  <text class="mono faint" x="840" y="65" font-size="9.5" text-anchor="end">source.cs</text>
+  <text class="mono syn-attr" x="508" y="74" font-size="11" font-weight="600">[ObservableEvent]</text>
+  <text class="mono" x="508" y="94" font-size="11"><tspan class="syn-kw">public event</tspan> <tspan class="syn-type">Action</tspan><tspan class="syn-punct">&lt;</tspan><tspan class="syn-id">T</tspan><tspan class="syn-punct">&gt;?</tspan> <tspan class="syn-id">Changed</tspan><tspan class="syn-punct">;</tspan></text>
+
+  <!-- Compiler bridge -->
+  <line stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1.25" x1="672" y1="108" x2="672" y2="146"/>
+  <circle class="accent anim" r="2.6">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M672 108 V146"/>
+  </circle>
+  <rect class="accent-pill" x="580" y="117" width="184" height="20" rx="10"/>
+  <text class="mono accent" x="672" y="130.5" font-size="9.5" font-weight="600" text-anchor="middle" letter-spacing="0.4">Roslyn SG · compile-time</text>
+
+  <!-- Emitted card -->
+  <rect class="accent-box" x="492" y="146" width="360" height="68" rx="10"/>
+  <text class="mono accent" x="840" y="161" font-size="9.5" font-weight="600" text-anchor="end">*.g.cs</text>
+  <text class="mono syn-comment" x="508" y="167" font-size="10">// emitted at compile time · 0 reflection</text>
+  <text class="mono" x="508" y="186" font-size="10.5"><tspan class="syn-kw">public</tspan> <tspan class="syn-type">Observable</tspan><tspan class="syn-punct">&lt;</tspan><tspan class="syn-id">T</tspan><tspan class="syn-punct">&gt;</tspan> <tspan class="syn-id">ChangedAsObservable</tspan><tspan class="syn-punct">()</tspan></text>
+  <circle class="emerald" cx="511.5" cy="200.5" r="2.5"/>
+  <text class="mono muted" x="520" y="203.5" font-size="9.5" font-weight="500">emitted · AOT-safe</text>
+</svg>

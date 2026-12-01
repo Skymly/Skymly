@@ -1,80 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="108" viewBox="0 0 880 108" role="img" aria-label="Declare attributes, compile with Roslyn, emit generated C#, run on a tiny runtime">
-  <title>How the libraries work</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="126" viewBox="0 0 880 126" role="img" aria-label="Declare attributes, analyze Roslyn symbols, emit generated C# APIs, run on a tiny runtime">
+  <title>Compile-time Roslyn pipeline</title>
+  <defs>
+    <linearGradient id="pipe-light-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
   <style>
-    .fg { fill: #1f2328; }
-    .muted { fill: #656d76; }
-    .faint { fill: #8b949e; }
-    .accent { fill: #7c3aed; }
-    .mark { fill: #7c3aed; }
-    .line { stroke: #d0d7de; fill: none; }
-    .card-bg { fill: #ffffff; stroke: #d0d7de; }
-    .soft { fill: #7c3aed; opacity: 0.09; }
-    .stage { fill: #ffffff; stroke: #d0d7de; }
-    .wave-solid { fill: none; stroke: #7c3aed; stroke-width: 1.6; stroke-linecap: round; opacity: 0.28; }
-    .wave-dash { fill: none; stroke: #7c3aed; stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 5 11; }
-    .icon-stroke { stroke: #7c3aed; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
-    .icon-fill { fill: #7c3aed; }
-    .arrow { stroke: #7c3aed; fill: none; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; opacity: 0.7; }
-    .rail { stroke: #7c3aed; fill: none; stroke-width: 1.2; opacity: 0.28; }
-    .title { font: 700 38px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
-    .zh { font: 400 15px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
-    .motto { font: 600 14px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; letter-spacing: 0.4px; }
-    .tag { font: 500 12px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; letter-spacing: 0.25px; }
-    .kicker { font: 600 10px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; letter-spacing: 1.6px; }
-    .card-num { font: 700 11px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; letter-spacing: 1.4px; }
-    .card-role { font: 600 10px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; letter-spacing: 1.2px; }
-    .card-title { font: 700 18px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
-    .card-sub { font: 400 12.5px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
-    .stage-title { font: 700 12.5px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; letter-spacing: 0.6px; }
-    .stage-sub { font: 500 10.5px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
-    @media (prefers-color-scheme: dark) {
-      .fg { fill: #e6edf3; }
-      .muted { fill: #9198a1; }
-      .faint { fill: #8b949e; }
-      .accent { fill: #a78bfa; }
-      .mark { fill: #8b5cf6; }
-      .line { stroke: #30363d; }
-      .card-bg { fill: #0d1117; stroke: #30363d; }
-      .soft { fill: #a78bfa; opacity: 0.11; }
-      .stage { fill: #0d1117; stroke: #30363d; }
-      .wave-solid { stroke: #a78bfa; }
-      .wave-dash { stroke: #a78bfa; }
-      .icon-stroke { stroke: #a78bfa; }
-      .icon-fill { fill: #a78bfa; }
-      .arrow { stroke: #a78bfa; }
-      .rail { stroke: #a78bfa; }
+    .fg { fill: #0f172a; }
+    .secondary { fill: #475569; }
+    .muted { fill: #64748b; }
+    .faint { fill: #94a3b8; }
+    .accent { fill: #6d28d9; }
+    .accent2 { fill: #4f46e5; }
+    .emerald { fill: #059669; }
+    .hairline { stroke: #e5eaf2; fill: none; }
+    .inset-box { fill: #f3f6fa; stroke: #e2e8f0; stroke-width: 1; }
+    .accent-box { fill: #f3f6fa; stroke: #7c3aed; stroke-opacity: 0.28; stroke-width: 1; }
+    .accent-pill { fill: #6d28d9; fill-opacity: 0.08; stroke: #7c3aed; stroke-opacity: 0.28; stroke-width: 1; }
+    .chip-box { fill: #f3f6fa; stroke: #e2e8f0; stroke-width: 1; }
+    .cross { stroke: #6366f1; stroke-opacity: 0.22; stroke-width: 1; fill: none; }
+    .rail { stroke: #d8e0eb; stroke-width: 1.25; fill: none; }
+    .rail-accent { stroke: #6d28d9; stroke-opacity: 0.45; stroke-width: 1.25; fill: none; }
+    .arrow { stroke: #6d28d9; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .icon-stroke { stroke: #6d28d9; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-stroke-2 { stroke: #4f46e5; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-fill { fill: #6d28d9; }
+    .syn-attr { fill: #6d28d9; }
+    .syn-kw { fill: #4f46e5; }
+    .syn-type { fill: #0369a1; }
+    .syn-id { fill: #0f172a; }
+    .syn-comment { fill: #64748b; }
+    .syn-punct { fill: #94a3b8; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim { display: none; }
     }
-</style>
-  <path class="rail" d="M114 52 H774"/>
-  <g transform="translate(70 24)">
-    <rect class="stage" x="0" y="0" width="88" height="56" rx="12"/>
-    <text class="fg stage-title" x="44" y="24" text-anchor="middle">Declare</text>
-    <text class="muted stage-sub" x="44" y="42" text-anchor="middle">attributes</text>
-  </g>
-  <g transform="translate(290 24)">
-    <rect class="stage" x="0" y="0" width="88" height="56" rx="12"/>
-    <text class="fg stage-title" x="44" y="24" text-anchor="middle">Compile</text>
-    <text class="muted stage-sub" x="44" y="42" text-anchor="middle">Roslyn SG</text>
-  </g>
-  <g transform="translate(510 24)">
-    <rect class="stage" x="0" y="0" width="88" height="56" rx="12"/>
-    <text class="fg stage-title" x="44" y="24" text-anchor="middle">Emit</text>
-    <text class="muted stage-sub" x="44" y="42" text-anchor="middle">generated C#</text>
-  </g>
-  <g transform="translate(730 24)">
-    <rect class="stage" x="0" y="0" width="88" height="56" rx="12"/>
-    <text class="fg stage-title" x="44" y="24" text-anchor="middle">Run</text>
-    <text class="muted stage-sub" x="44" y="42" text-anchor="middle">tiny runtime</text>
-  </g>
-  <path class="arrow" d="M158 52 h42"/>
-  <path class="arrow" d="M194 46 l8 6 -8 6"/>
-  <path class="arrow" d="M378 52 h42"/>
-  <path class="arrow" d="M414 46 l8 6 -8 6"/>
-  <path class="arrow" d="M598 52 h42"/>
-  <path class="arrow" d="M634 46 l8 6 -8 6"/>
-  <circle class="accent" r="3.4">
-    <animateMotion dur="3.6s" repeatCount="indefinite" path="M114 52 H774"/>
+  </style>
+
+  <!-- Continuous rail behind stage cards -->
+  <path class="rail" d="M98 45 H782"/>
+  <circle class="accent anim" r="3.2">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M98 45 H782"/>
   </circle>
-  <text class="faint tag" x="440" y="100" text-anchor="middle">the compiler writes the boring parts</text>
+
+  <g transform="translate(2 4)">
+    <rect x="0.5" y="0.5" width="191" height="82" rx="12" fill="url(#pipe-light-card)" stroke="#d8e0eb"/>
+    <rect x="16" y="0.5" width="34" height="2" rx="1" fill="#6d28d9" opacity="0.8"/>
+    <text class="mono accent" x="16" y="22" font-size="10" font-weight="700" letter-spacing="1">01</text>
+    <rect class="accent-pill" x="40" y="10" width="42" height="17" rx="4.5"/>
+    <text class="mono accent" x="61" y="21.5" font-size="9.5" font-weight="600" text-anchor="middle">*.cs</text>
+    <g transform="translate(160 11)"><path class="icon-stroke" d="M4 3 h-2.5 v10 h2.5 M12 3 h2.5 v10 h-2.5"/><circle class="icon-fill" cx="8" cy="8" r="1.6"/></g>
+    <text class="sans fg" x="16" y="48" font-size="14.5" font-weight="700">Declare</text>
+    <text class="sans secondary" x="16" y="67" font-size="11">Attributes &amp; intent</text>
+  </g>
+  <g transform="translate(230 4)">
+    <rect x="0.5" y="0.5" width="191" height="82" rx="12" fill="url(#pipe-light-card)" stroke="#d8e0eb"/>
+    <rect x="16" y="0.5" width="34" height="2" rx="1" fill="#6d28d9" opacity="0.8"/>
+    <text class="mono accent" x="16" y="22" font-size="10" font-weight="700" letter-spacing="1">02</text>
+    <rect class="accent-pill" x="40" y="10" width="62" height="17" rx="4.5"/>
+    <text class="mono accent" x="71" y="21.5" font-size="9.5" font-weight="600" text-anchor="middle">ISymbol</text>
+    <g transform="translate(160 11)"><circle class="icon-stroke" cx="4" cy="8" r="2"/><circle class="icon-stroke" cx="12" cy="4" r="2"/><circle class="icon-stroke" cx="12" cy="12" r="2"/><path class="icon-stroke" d="M6 7.2 L10 4.8 M6 8.8 L10 11.2"/></g>
+    <text class="sans fg" x="16" y="48" font-size="14.5" font-weight="700">Analyze</text>
+    <text class="sans secondary" x="16" y="67" font-size="11">Roslyn symbol graph</text>
+  </g>
+  <g transform="translate(458 4)">
+    <rect x="0.5" y="0.5" width="191" height="82" rx="12" fill="url(#pipe-light-card)" stroke="#d8e0eb"/>
+    <rect x="16" y="0.5" width="34" height="2" rx="1" fill="#6d28d9" opacity="0.8"/>
+    <text class="mono accent" x="16" y="22" font-size="10" font-weight="700" letter-spacing="1">03</text>
+    <rect class="accent-pill" x="40" y="10" width="55" height="17" rx="4.5"/>
+    <text class="mono accent" x="67.5" y="21.5" font-size="9.5" font-weight="600" text-anchor="middle">*.g.cs</text>
+    <g transform="translate(160 11)"><path class="icon-stroke" d="M5 4.5 L2 8 L5 11.5 M11 4.5 L14 8 L11 11.5 M9 3.5 L7 12.5"/></g>
+    <text class="sans fg" x="16" y="48" font-size="14.5" font-weight="700">Emit</text>
+    <text class="sans secondary" x="16" y="67" font-size="11">Generated C# APIs</text>
+  </g>
+  <g transform="translate(686 4)">
+    <rect x="0.5" y="0.5" width="191" height="82" rx="12" fill="url(#pipe-light-card)" stroke="#d8e0eb"/>
+    <rect x="16" y="0.5" width="34" height="2" rx="1" fill="#6d28d9" opacity="0.8"/>
+    <text class="mono accent" x="16" y="22" font-size="10" font-weight="700" letter-spacing="1">04</text>
+    <rect class="accent-pill" x="40" y="10" width="68" height="17" rx="4.5"/>
+    <text class="mono accent" x="74" y="21.5" font-size="9.5" font-weight="600" text-anchor="middle">AOT / IL</text>
+    <g transform="translate(160 11)"><path class="icon-stroke" d="M9 1.5 L3.5 9 H8 L7 14.5 L12.5 7 H8 Z"/></g>
+    <text class="sans fg" x="16" y="48" font-size="14.5" font-weight="700">Run</text>
+    <text class="sans secondary" x="16" y="67" font-size="11">Tiny zero-bloat runtime</text>
+  </g>
+  <path class="arrow" d="M200 45 h22 M217 40.5 l5 4.5 -5 4.5"/>
+  <path class="arrow" d="M428 45 h22 M445 40.5 l5 4.5 -5 4.5"/>
+  <path class="arrow" d="M656 45 h22 M673 40.5 l5 4.5 -5 4.5"/>
+
+  <text class="mono muted" x="440" y="114" font-size="10" font-weight="500" letter-spacing="1.4" text-anchor="middle">COMPILE-TIME METAPROGRAMMING  ·  THE COMPILER WRITES THE BORING PARTS</text>
 </svg>
