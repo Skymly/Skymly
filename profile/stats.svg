@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">&#33853;&#31508;wys&#39; GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 118, Total Commits  : 4105, Total PRs: 2335, Total PRs Reviewed: 638, Total Issues: 2469, Contributed to (last year): 11</desc>
+        <desc id="descId">Total Stars Earned: 118, Total Commits  : 4113, Total PRs: 2335, Total PRs Reviewed: 638, Total Issues: 2469, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -79,7 +79,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 32.35415368167651;
+        stroke-dashoffset: 32.34069283549423;
       }
     }
   
